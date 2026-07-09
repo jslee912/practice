@@ -1,0 +1,21 @@
+.banner {
+  padding: var(--space-3xl);
+  background: var(--canvas);
+  text-align: center;
+}
+
+.banner-title {
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 58.24px;
+  letter-spacing: -0.5px;
+  margin: 0 0 var(--space-lg) 0;
+}
+
+.banner-subtitle {
+  font-size: 16px;
+  line-height: 25.6px;
+  letter-spacing: -0.16px;
+  color: var(--body-mid);
+  margin: 0;
+}

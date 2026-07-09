@@ -1,0 +1,59 @@
+.board {
+  padding: var(--space-3xl);
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.board-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+}
+
+.board-title {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 41.6px;
+  margin: 0;
+}
+
+.board-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 1px solid var(--hairline);
+}
+
+.board-table th {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--mute);
+  text-align: left;
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.board-table td {
+  font-size: 14px;
+  line-height: 22.4px;
+  color: var(--body);
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.board-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.col-id,
+.col-date,
+.col-views {
+  width: 90px;
+  color: var(--mute);
+}
+
+.col-author {
+  width: 120px;
+}
